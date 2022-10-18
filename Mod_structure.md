@@ -1,0 +1,1 @@
+1.  REDIRECT [Game structure](Game_structure "wikilink")

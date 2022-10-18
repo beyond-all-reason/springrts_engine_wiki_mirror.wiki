@@ -1,0 +1,1 @@
+1.  REDIRECT [Animation-LuaScripting](Animation-LuaScripting "wikilink")

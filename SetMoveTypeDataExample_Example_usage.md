@@ -1,0 +1,1 @@
+1.  REDIRECT [SetMoveTypeDataExample](SetMoveTypeDataExample "wikilink")

@@ -1,0 +1,1 @@
+1.  REDIRECT [Gamedev:Buildpics](Gamedev:Buildpics "wikilink")

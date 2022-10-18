@@ -1,0 +1,1 @@
+1.  REDIRECT [Simple Game Tutorial](Simple_Game_Tutorial "wikilink")

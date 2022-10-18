@@ -1,0 +1,1 @@
+1.  REDIRECT [Mapdev:SMF format](Mapdev:SMF_format "wikilink")

@@ -1,0 +1,1 @@
+1.  REDIRECT [Kernel Panic](Kernel_Panic "wikilink")

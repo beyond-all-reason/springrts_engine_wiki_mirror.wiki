@@ -1,0 +1,1 @@
+1.  REDIRECT [Gamedev:WeaponDefs](Gamedev:WeaponDefs "wikilink")

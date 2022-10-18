@@ -1,0 +1,1 @@
+1.  REDIRECT [Slackware install](Slackware_install "wikilink")

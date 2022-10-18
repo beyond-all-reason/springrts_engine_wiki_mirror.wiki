@@ -1,0 +1,1 @@
+1.  REDIRECT [The Lost Legacy](The_Lost_Legacy "wikilink")

@@ -1,0 +1,1 @@
+1.  REDIRECT [Building_spring](Building_spring "wikilink")

@@ -1,0 +1,1 @@
+1.  REDIRECT [3DModels:Textures](3DModels:Textures "wikilink")

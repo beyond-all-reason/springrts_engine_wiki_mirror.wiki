@@ -1,0 +1,1 @@
+1.  REDIRECT [Strategy and Tactics](Strategy_and_Tactics "wikilink")

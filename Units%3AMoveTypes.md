@@ -1,0 +1,1 @@
+1.  REDIRECT [Movedefs.lua](Movedefs.lua "wikilink")

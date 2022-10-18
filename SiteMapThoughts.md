@@ -1,0 +1,1 @@
+1.  REDIRECT [Spring:SiteMapThoughts](Spring:SiteMapThoughts "wikilink")

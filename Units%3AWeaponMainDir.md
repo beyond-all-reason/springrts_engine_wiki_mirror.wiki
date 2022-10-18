@@ -1,0 +1,1 @@
+1.  REDIRECT [Gamedev:WeaponMainDir](Gamedev:WeaponMainDir "wikilink")

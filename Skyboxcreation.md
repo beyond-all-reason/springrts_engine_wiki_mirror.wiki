@@ -1,0 +1,1 @@
+1.  REDIRECT [Mapdev:Howto skybox](Mapdev:Howto_skybox "wikilink")

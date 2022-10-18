@@ -1,0 +1,1 @@
+1.  REDIRECT [Mapdev:mapinfo.lua](Mapdev:mapinfo.lua "wikilink")

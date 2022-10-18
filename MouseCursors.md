@@ -1,0 +1,1 @@
+1.  REDIRECT [Gamedev:MouseCursors](Gamedev:MouseCursors "wikilink")
