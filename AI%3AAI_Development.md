@@ -1,0 +1,1 @@
+1.  REDIRECT [AI:Links](AI:Links "wikilink")

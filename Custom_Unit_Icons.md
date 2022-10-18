@@ -1,0 +1,1 @@
+1.  REDIRECT [Icontypes.lua](Icontypes.lua "wikilink")

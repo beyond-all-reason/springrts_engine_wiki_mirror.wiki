@@ -1,0 +1,1 @@
+1.  REDIRECT [KAI](KAI "wikilink")

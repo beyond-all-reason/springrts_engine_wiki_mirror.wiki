@@ -1,0 +1,1 @@
+1.  REDIRECT [AI:Skirmish:List](AI:Skirmish:List "wikilink")

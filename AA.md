@@ -1,0 +1,1 @@
+1.  REDIRECT [Absolute Annihilation](Absolute_Annihilation "wikilink")
